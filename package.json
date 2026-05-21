@@ -1,0 +1,11 @@
+{
+  "name": "genshin-guides-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate.js"
+  },
+  "dependencies": {
+    "marked": "^5.1.1"
+  }
+}

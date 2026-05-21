@@ -1,0 +1,42 @@
+[
+  {
+    "title": "钟离 - 护盾与控场（示例）",
+    "excerpt": "岩元素强力护盾与元素爆发的玩法解析与圣遗物推荐。",
+    "url": "guides/zhongli.html",
+    "md": "content/zhongli.md",
+    "image": "images/zhongli.svg",
+    "tags": ["岩","护盾","支援"]
+  },
+  {
+    "title": "甘雨 - 输出与走位（示例）",
+    "excerpt": "甘雨的站位、蓄力射击优化与冰元素队伍搭配建议。",
+    "url": "guides/ganyu.html",
+    "md": "content/ganyu.md",
+    "image": "images/ganyu.svg",
+    "tags": ["冰","输出","弓"]
+  },
+  {
+    "title": "班尼特 - 烧队/治疗（示例）",
+    "excerpt": "班尼特的元素爆发收益与最佳队伍搭配。",
+    "url": "guides/bennett.html",
+    "md": "content/bennett.md",
+    "image": "images/bennett.svg",
+    "tags": ["火","治疗","辅佐"]
+  },
+  {
+    "title": "通用：双手剑构建（示例）",
+    "excerpt": "如何为双手剑角色选择合适的武器与主/副词条。",
+    "url": "guides/weapon-builds.html",
+    "md": "content/weapon-builds.md",
+    "image": "images/weapon-builds.svg",
+    "tags": ["武器","双手剑"]
+  },
+  {
+    "title": "角色合集（示例）",
+    "excerpt": "若干角色的通用思路与构建建议集合页。",
+    "url": "guides/characters.html",
+    "md": "content/characters.md",
+    "image": "images/characters.svg",
+    "tags": ["合集","角色"]
+  }
+]

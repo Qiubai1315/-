@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-05-21T03:32:22.734Z",
+    "backupDir": "guides_backup/2026-05-21T03-32-22-734Z",
+    "fileCount": 5,
+    "method": "move",
+    "maxBackups": 5
+  },
+  {
+    "timestamp": "2026-05-21T04:10:30.018Z",
+    "backupDir": "guides_backup/2026-05-21T04-10-30-018Z",
+    "fileCount": 5,
+    "method": "move",
+    "maxBackups": 5
+  },
+  {
+    "timestamp": "2026-05-21T04:16:34.947Z",
+    "backupDir": "guides_backup/2026-05-21T04-16-34-947Z",
+    "fileCount": 5,
+    "method": "move",
+    "maxBackups": 5
+  },
+  {
+    "timestamp": "2026-05-21T04:24:37.097Z",
+    "backupDir": "guides_backup/2026-05-21T04-24-37-097Z",
+    "fileCount": 5,
+    "method": "move",
+    "maxBackups": 5
+  }
+]

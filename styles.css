@@ -1,0 +1,47 @@
+/* Basic responsive styles for 原神攻略站 */
+:root{--bg:#f7f7f9;--card:#ffffff;--accent:#6b9cff;--muted:#666}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.site-header{background:#fff;border-bottom:1px solid #e6e6e9}
+.site-header .container{display:flex;align-items:center;gap:1rem}
+.brand{font-weight:700;color:var(--accent);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:transparent;border:0;font-size:1.25rem}
+.main-nav{margin-left:auto;display:flex;gap:1rem}
+.main-nav a{color:var(--muted);text-decoration:none}
+.hero{padding:2rem 0}
+.hero h1{margin:.2rem 0 0;font-size:1.6rem}
+.search-wrap{margin-top:1rem}
+#searchInput{width:100%;padding:.6rem;border:1px solid #ddd;border-radius:6px}
+.guides h2{margin:1.5rem 0 .5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.guide-card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04)}
+.guide-card .title{margin:.25rem 0;font-size:1.05rem}
+.guide-card .excerpt{color:var(--muted);font-size:.95rem}
+.read-more{display:inline-block;margin-top:.6rem;color:var(--accent);text-decoration:none}
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted);margin-top:2rem}
+
+@media (max-width:700px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:60px;background:#fff;padding:1rem;display:none;flex-direction:column}
+  .main-nav.show{display:flex}
+}
+
+/* Search suggestions */
+.search-wrap{position:relative}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + .4rem);background:var(--card);border:1px solid #e6e6e9;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.06);max-height:240px;overflow:auto;z-index:40}
+.suggestions a{display:block;padding:.6rem .75rem;text-decoration:none;color:#111;border-bottom:1px solid #f1f1f3}
+.suggestions a:last-child{border-bottom:0}
+.suggestions a:hover{background:#f5f8ff}
+
+.suggestions a.selected{background:#eef6ff}
+.suggestion-item .small{font-size:.9rem;color:var(--muted);margin-top:.25rem}
+
+/* hero image */
+.hero-wrap{text-align:center;margin:1rem 0}
+.hero-image{max-width:100%;height:auto;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+/* tags */
+.tags{margin:0.5rem 0 1rem}
+.tag-chip{display:inline-block;background:#eef6ff;color:var(--accent);padding:4px 8px;border-radius:999px;font-size:.85rem;margin-right:.5rem}
+
